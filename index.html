@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Thornhold 3D</title>
+  <meta name="theme-color" content="#1d1610">
+  <link rel="icon" href="favicon.svg">
+  <meta http-equiv="refresh" content="0; url=https://davidhuntley.github.io/thornhold/world/">
+  <style>
+    html,body{margin:0;padding:0;min-height:100%;}
+    body{
+      font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+      background:#1d1610 radial-gradient(circle at 30% 20%,#3a2a1a 0,#1d1610 70%);
+      color:#f3e6c8;
+      display:flex;align-items:center;justify-content:center;
+      min-height:100vh;text-align:center;padding:24px;
+    }
+    p{font-size:1.15rem;line-height:1.5;max-width:28rem;}
+    a{color:#e8c46a;font-weight:bold;}
+    a:hover{color:#ffe9a4;}
+  </style>
+  <script>
+    (function () {
+      var dest = "https://davidhuntley.github.io/thornhold/world/" + location.search + location.hash;
+      location.replace(dest);
+    })();
+  </script>
+</head>
+<body>
+  <p>Opening <a id="fallback" href="https://davidhuntley.github.io/thornhold/world/">Thornhold 3D</a>…</p>
+  <script>
+    document.getElementById("fallback").href =
+      "https://davidhuntley.github.io/thornhold/world/" + location.search + location.hash;
+  </script>
+</body>
+</html>
