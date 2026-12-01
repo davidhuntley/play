@@ -1,6 +1,6 @@
 # play
 
-Short address for **Thornhold 3D**.
+Short address for **DarkReave** (the 3D game, was Thornhold 3D).
 
 Type this in a browser:
 
